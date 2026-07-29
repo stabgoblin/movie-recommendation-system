@@ -1,4 +1,4 @@
-mkdir -p ~/.strealit/
+mkdir -p ~/.streamlit/
 
 echo "\
 [server]\n\

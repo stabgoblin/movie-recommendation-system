@@ -1,0 +1,23 @@
+# Virtual environment files and directories
+/Include/
+/Lib/
+/Scripts/
+/share/
+/etc/
+/venv/
+/.venv/
+pyvenv.cfg
+CACHEDIR.TAG
+
+# Large generated data files (over GitHub's 100MB limit)
+similarity.pkl
+
+# Python caches and compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDE and OS settings
+.DS_Store
+.vscode/
+.idea/
